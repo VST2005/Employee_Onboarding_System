@@ -1,0 +1,6 @@
+ServiceNow Employee Onboarding System
+
+Designed and developed a custom Employee Onboarding Automation System using ServiceNow App Engine Studio. Built custom tables for onboarding requests, employee records, and task management while implementing Business Rules to automate employee creation and IT/HR/Training task generation upon approval. Created dashboards and reports for onboarding visibility, operational tracking, and workflow efficiency.
+
+Key Skills:
+ServiceNow, App Engine Studio, GlideRecord, Business Rules, Workflow Automation, Dashboard Reporting

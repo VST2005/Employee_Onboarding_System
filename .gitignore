@@ -1,0 +1,21 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp Files
+*.tmp
+*.temp
+
+# ServiceNow export files (optional large exports)
+*.xml
+
+# Node / Editor
+node_modules/
+.vscode/
+.idea/
+
+# Screenshots cache
+screenshots/.cache/
